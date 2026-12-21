@@ -15,6 +15,7 @@
 *   [Adding books](Adding-Books)
 *   [A book's page and series](Book-Page-and-Series)
 *   [Reading and progress](Reading-and-Progress)
+*   [Importing](Importing)
 *   [Statistics](Statistics)
 *   [Loans](Loans)
 *   [E-books](E-books)
