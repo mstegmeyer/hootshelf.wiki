@@ -3,7 +3,8 @@
 The first person to open a new instance creates the admin account. After that
 there is no public sign-up: an admin adds everyone else on the Users page
 ("Add user"), and the page shows the sign-in details to send them once. The
-password is not kept anywhere, so each person can change it under Account.
+password is not kept anywhere, so each person can change it under Account, in
+the web app **Settings → Account**.
 
 Everything in the library is shared by the household: books, copies, places
 and loans. Reading status, progress and statistics are kept per person, but they
@@ -12,14 +13,20 @@ and notes, and your statistics.
 
 ## What only admins can do
 
-Admins also find **Catalogues** (see
+In the web app, admins also find **Users**, **Sharing** (whether people without
+an account can open wishlists, see
+[Sharing your wishlist](Reading-and-Progress#sharing-your-wishlist)),
+**Book catalogues** (see
 [Book catalogues and covers](Book-Catalogues-and-Covers)) and **Import
-e-books** (see [E-books](E-books#importing-many-e-books-at-once)) in the
-account menu of the web app, and **Users**. On the Users page, an admin can
+e-books** (see [E-books](E-books#importing-many-e-books-at-once)) under
+**Settings**. The phone apps have **Users** in the account menu. On the Users
+page, an admin can
 
 *   add a user,
 *   reset a user's password (that person is signed out on all devices),
 *   make a member an admin, or remove the admin role (the last admin stays one),
+*   choose the language new users start with in the web app (everyone can change
+    their own, see [Appearance and languages](Appearance-and-Languages)),
 *   remove a user: they can no longer sign in and their reading history is
     deleted, while the books and copies they added stay in the library.
 

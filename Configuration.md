@@ -17,6 +17,7 @@ services:
 | --------------------- | ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `PORT`                | `3000`                                   | HTTP port (`1`–`65535`)                                                                                                                                                       |
 | `HOST`                | unset (all interfaces)                   | Interface address to bind, such as `127.0.0.1` behind a local reverse proxy                                                                                                   |
+| `TZ`                  | `UTC` in Docker                          | Time zone, such as `Europe/Berlin`, for the day of what [KOReader sends](E-readers-and-OPDS) and of the demo's data                                                        |
 | `DATA_DIR`            | `./data` (`/data` in Docker)             | Where the database lives; keep it on a local disk                                                                                                                             |
 | `EBOOK_DIR`           | `./ebook` (`/ebook` in Docker)           | Where the e-book files live; may be a synced or network folder                                                                                                                |
 | `AUDIOBOOK_DIR`       | `./audiobook` (`/audiobook` in Docker)   | Where the audiobook files live; may be a synced or network folder                                                                                                             |
@@ -28,7 +29,7 @@ services:
 | `BASE_URL`            | unset                                    | Public `http://` or `https://` address, such as `https://books.example.net`. Set it behind an HTTPS reverse proxy; then only that address is accepted and cookies are secure. |
 | `TRUSTED_ORIGINS`     | unset                                    | Comma-separated extra `http://` or `https://` origins accepted alongside `BASE_URL`, e.g. for households reaching the server over both LAN and an external proxy              |
 | `TRUST_PROXY`         | `off`                                    | Reverse-proxy hops to trust for `X-Forwarded-For`: `off`/`false`/`0` (ignore it), `on`/`true`/`1` (1 hop), or a positive integer `N` (`N` hops from the right)                |
-| `BUY_LINK`            | `on`                                     | Whether wishlist books show a buy link (`on`/`true`/`1` or `off`/`false`/`0`)                                                                                                 |
+| `BUY_LINK`            | `on`                                     | Whether wishlist books show a buy link, also on a shared wishlist (`on`/`true`/`1` or `off`/`false`/`0`)                                                                      |
 | `DEMO`                | `off`                                    | Turns the instance into a [public demo](Public-Demo) that empties itself on every start                                                                                    |
 
 Boolean settings (`BUY_LINK`, `DEMO`) accept `on`/`true`/`1` and `off`/`false`/`0` (case-insensitive) and refuse other values on startup.
@@ -36,5 +37,5 @@ Boolean settings (`BUY_LINK`, `DEMO`) accept `on`/`true`/`1` and `off`/`false`/`
 More settings: [Reverse proxy](Reverse-Proxy) and
 [Book catalogues and covers](Book-Catalogues-and-Covers) (catalogue order,
 on/off switches, the Google Books API key and DNB covers can also be managed
-by admins in the web app under **Catalogues**; environment variables take
-precedence when set).
+by admins in the web app under **Settings → Book catalogues**; environment
+variables take precedence when set).

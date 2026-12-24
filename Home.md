@@ -20,11 +20,11 @@ The screenshots show a made-up household, the same one as the
 *   **Bring your data along** from Goodreads, StoryGraph or Calibre, and take it
     out as CSV.
 *   **Phone apps for iPhone and Android** that work offline.
-*   **English and German.**
+*   **English, German, French, Spanish, Italian and Dutch.**
 
 ## Where to start
 
-*   Try it first in the [public demo](https://hootshelf-demo.stegmeyer.dev).
+*   Try it first in the [public demo](https://demo.hootshelf.com).
 *   Run your own: [Installation](Installation), then
     [Configuration](Configuration).
 *   Add the people you live with: [Household members](Household-Members).
