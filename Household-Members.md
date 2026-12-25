@@ -13,13 +13,13 @@ and notes, and your statistics.
 
 ## What only admins can do
 
-In the web app, admins also find **Users**, **Sharing** (whether people without
-an account can open wishlists, see
+In the web app, admins also find **Users** (which has the switch for whether
+people without an account can open wishlists, see
 [Sharing your wishlist](Reading-and-Progress#sharing-your-wishlist)),
 **Book catalogues** (see
 [Book catalogues and covers](Book-Catalogues-and-Covers)) and **Import
 e-books** (see [E-books](E-books#importing-many-e-books-at-once)) under
-**Settings**. The phone apps have **Users** in the account menu. On the Users
+**Settings**. The phone apps have **Users** under **More**. On the Users
 page, an admin can
 
 *   add a user,

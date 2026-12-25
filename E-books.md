@@ -1,7 +1,7 @@
 # E-books
 
-Upload EPUB and PDF files with "Add book", or with "Add e-book" on a book's
-page. They are stored
+Upload EPUB and PDF files with "Add book", or with "Add" and then "Add e-book"
+under "Copies and files" on a book's page. They are stored
 as `<author>/<title>` in a folder you can sync to an e-reader; the server keeps
 the names in step when a book's title changes, and writes title, authors and
 cover into EPUBs that are not copy-protected. Copy-protected e-books are stored
@@ -11,7 +11,7 @@ as they are. A file can have up to 300 MB.
 
 To bring in an existing collection, copy it into the server's import folder,
 `/audiobook/_import` (the same folder audiobooks are imported from), and open
-**Settings → Import e-books** in the web app (admins only). Any layout works:
+**Settings → Import & export → Import e-books** in the web app (admins only). Any layout works:
 loose EPUB and PDF files, folders of them, or a whole Calibre library. Hidden
 files and folders that hold audio files are left out.
 

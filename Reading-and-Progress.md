@@ -5,6 +5,10 @@ with progress by page or by listening time. Books you read but do not own
 count too. The Reading page shows what you are reading now, your reading list
 and your wishlist.
 
+"Add a book" beside "Currently reading" adds a book you start today, and beside
+"Wishlist" one you want but do not have. The "..." menu imports your reading
+history (see [Importing](Importing)).
+
 ![The Reading page with the current books, the reading list and the wishlist](images/reading.webp)
 
 <p>
@@ -17,9 +21,9 @@ by itself; see [Reading e-books](Reading-E-books) and
 [Listening](Listening).
 
 Your progress is the latest entry: the one on the last day, and on that day
-the one furthest into the book. "Update progress" lists the entries of the
-current read-through. To correct a wrong one, remove it there and log the
-right one. Removing the last page of a finished book makes it a book you are
+the one furthest into the book. "Update progress" holds the entries of the
+current read-through under "Logged so far". To correct a wrong one, remove it
+there and log the right one. Removing the last page of a finished book makes it a book you are
 reading again.
 
 When you have finished a book, you can rate it with one to five stars and add a
@@ -33,7 +37,7 @@ a rating or a note to lose.
 
 With two or more people in the household, the Household page shows what
 everyone is reading now, and what was started, finished, abandoned and added
-lately.
+lately. The phone apps have it under **More**.
 
 ## Buying a book
 
@@ -65,9 +69,9 @@ home network, it has to be reachable from the internet, for example through a
 in the apps) gives you the list to paste into a message.
 
 An admin can turn these links off for the whole household, in the web app under
-**Settings → Sharing**. Links already sent then stop working, and "Share
-wishlist" offers only the list as text. Turned on again, the same links work
-again, and taken books are still taken.
+**Settings → Users**, under "Wishlist links". Links already sent then stop
+working, and "Share wishlist" offers only the list as text. Turned on again, the
+same links work again, and taken books are still taken.
 
 Household members need no link: the Household page has a "Wishlists" view with
 the others' wishlists, where they can mark books too, also while links are
