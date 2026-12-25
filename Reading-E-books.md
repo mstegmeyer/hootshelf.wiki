@@ -5,11 +5,12 @@ apps, PDFs in the phone apps; in the browser you can download a PDF.
 Copy-protected e-books cannot be read in Hootshelf.
 
 A book you are not reading opens at once, and Hootshelf logs nothing. If you
-have not started it yet, a bar offers "Start reading", which logs your progress
-from there on; closing the bar means you are only looking. Audiobooks do the
-same with "Start listening". A finished or abandoned book opens without the bar:
-set its status on the book's page, or choose "Read again" or "Pick up again"
-under "…" in the phone app's reader.
+have not started it yet, a card asks "Are you reading this book?". "Yes, track
+progress" logs your progress from there on; "Just looking" closes the card.
+Audiobooks do the same, asking whether you are listening. A finished or
+abandoned book opens without the card: set its status on the book's page, or
+choose "Read again" or "Pick up again" under "…" in the reader, where "Read
+again" goes back to the start of the book.
 
 Your place is saved, and the book opens there in the browser and on your other
 devices too.
@@ -50,7 +51,8 @@ bookmarks with a note.
     Case and accents do not matter.
 *   The slider below the page goes to any page of the book.
 *   After a contents entry, a hit or the slider, "Back to page" returns you to
-    where you were.
+    where you were. None of these jumps logs
+    progress; the next page turn does.
 *   "Text and theme" has the text size, the theme (Light, Sepia, Dark or Auto) and
     the typeface.
 
